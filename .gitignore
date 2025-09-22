@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter & local models
+t5_model_finetuned.ipynb
+abstractive-qa-t5/
+t5_qa_msmarco
